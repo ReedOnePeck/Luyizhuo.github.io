@@ -26,6 +26,7 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 
 🚀 News
 ======
+* 🎉 2026.11 获得**2026中国图像图形学报研究生学术沙龙杰出报告人、优秀海报**.
 * 🎉 2026.10 获得**博士生国家奖学金**.
 * 🎉 2026.10 One paper has been accepted by **Nature Machine Intelligence**.
 * 🎉 2026.09 One paper has been accepted by **NeurIPS 2026**.
@@ -112,6 +113,7 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 * 中国科协青年科技人才培育工程博士生专项计划
 * 中国科学院自动化研究所直博生实验班
 * 中国科学院人工智能菁英班奖学金（20/2050）
+* 中国图像图形学报研究生学术沙龙杰出报告人、优秀海报
 * 中国科学院攀登二等奖学金 
 * 北京市优秀本科毕业生
 * 北京市优秀本科毕业论文
