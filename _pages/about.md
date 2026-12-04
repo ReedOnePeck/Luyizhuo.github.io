@@ -26,7 +26,8 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 
 🚀 News
 ======
-* 🎉 2026.11 获得**2026中国图像图形学报研究生学术沙龙杰出报告人、优秀海报**.
+* 🎉 2026.12 One paper has been accepted by **AAAI 2027**.
+* 🎉 2026.11 获得**2026中国图像图形学报研究生学术论坛杰出报告人、优秀海报**.
 * 🎉 2026.10 获得**博士生国家奖学金**.
 * 🎉 2026.10 One paper has been accepted by **Nature Machine Intelligence**.
 * 🎉 2026.09 One paper has been accepted by **NeurIPS 2026**.
@@ -35,12 +36,9 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 * 🎉 2026.03 One paper has been accepted by **ICME 2026 (Oral)**.
 * 🎉 2026.01 One paper has been accepted by **ISBI 2026 (Oral)**.
 * 🎉 2026.01 One paper has been accepted by **Machine Intelligence Research 2026**.
-* 🎉 I will serve as a reviewer for **ICLR 2026**.
-* 🎉 I will serve as a PC member for **AAAI 2026**.
 * 🎉 入选自动化研究所**直博生实验班** (每年遴选10人).[[PDF]](https://github.com/ReedOnePeck/Luyizhuo.github.io/blob/master/images/Elite-Class.pdf)
 * 🎉 2025.03 One paper has been accepted by **Information Fusion**.
 * 🚑 2025.01 One paper has been accepted by **ICLR 2025**.  
-* 🎉 2023.11 I secured the third prize in the presentation competition at the UCAS AI Forum's Student Sub-forum.
 * 🎉 2023.07 One paper has been accepted by **ACM MM 2023**. 
 
 
@@ -48,6 +46,9 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 📝 Publications
 ======
 🐳 **2026**
+ * Hang Chen<sup>*</sup>, **Yizhuo Lu**<sup>*</sup>, Changde Du<sup>*</sup>, Huiguang He
+
+    UniMind: Disentangling Neural Representations for Unified Multi-Subject Video Decoding with Generalizable Adaptation.   **AAAI 2026**, **(Co-first author)**
 
 * Changde Du<sup>*</sup>, **Yizhuo Lu**<sup>*</sup>, Zhongyu Huang<sup>*</sup>, Yi Sun, Zisen Zhou, Shaozheng Qin, Huiguang He
 
@@ -67,9 +68,7 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 
     [Versatile Framework with Semantic and Structural guidance for Image Reconstruction from Brain Activity](https://arxiv.org/html/2606.00121v1) **Machine Intelligence Research 2026 (JCR Q1, IF=10)**. 
 
- * Hang Chen<sup>*</sup>, **Yizhuo Lu**<sup>*</sup>, Changde Du<sup>*</sup>, Huiguang He
 
-    UniMind: Disentangling Neural Representations for Unified Multi-Subject Video Decoding with Generalizable Adaptation.  **(Co-first author)**
 
 
     
@@ -113,8 +112,9 @@ I have been collaborating with [Dr. Changde Du](https://changdedu.github.io/) an
 * 中国科协青年科技人才培育工程博士生专项计划
 * 中国科学院自动化研究所直博生实验班
 * 中国科学院人工智能菁英班奖学金（20/2050）
-* 中国图像图形学报研究生学术沙龙杰出报告人、优秀海报
-* 中国科学院攀登二等奖学金 
+* 中国图像图形学报研究生学术论坛杰出报告人、优秀海报
+* 中国科学院攀登二等奖学金
+* 中国科学院大学三好学生 
 * 北京市优秀本科毕业生
 * 北京市优秀本科毕业论文
 * 费振勇奖学金（5/300）
