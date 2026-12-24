@@ -1,0 +1,222 @@
+// The homepage keeps the Academic Pages masthead, sidebar and content width.
+.page__content {
+  $accent: #14699a;
+  $ink: #233b51;
+  $subtle: #596b79;
+
+  > p a, .news a, #education + ul a { color: $accent; }
+
+  #news, #publications, #education, #honors, .work {
+    scroll-margin-top: $masthead-height + 16px;
+  }
+
+  .news {
+    margin: 1.8em 0;
+    border-top: 1px solid $border-color;
+    border-bottom: 1px solid $border-color;
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .8em 0;
+      color: $ink;
+      font-size: 1.12em;
+      font-weight: bold;
+      cursor: pointer;
+      list-style: none;
+
+      &::-webkit-details-marker { display: none; }
+      &:hover { color: $accent; }
+    }
+
+    .news-toggle {
+      display: flex;
+      align-items: center;
+      margin-right: .3em;
+      color: $accent;
+      font-size: .78em;
+      font-weight: normal;
+
+      &::after {
+        content: "";
+        width: .5em;
+        height: .5em;
+        margin: -.2em 0 0 .65em;
+        border-right: 2px solid;
+        border-bottom: 2px solid;
+        transform: rotate(45deg);
+      }
+    }
+
+    &:not([open]) .news-toggle span:last-child,
+    &[open] .news-toggle span:first-child { display: none; }
+
+    &[open] .news-toggle::after {
+      margin-top: .2em;
+      transform: rotate(225deg);
+    }
+
+    ul {
+      margin: 0 0 1em;
+      padding: 0;
+      font-size: .9em;
+      list-style: none;
+    }
+
+    li {
+      display: grid;
+      grid-template-columns: 4.7em 1fr;
+      padding: .32em 0;
+      margin: 0;
+    }
+
+    time {
+      color: $subtle;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  .research h2, #education, #honors {
+    color: $ink;
+    margin: 1.6em 0 .8em;
+  }
+
+  .research-topic h3 {
+    font-size: 1.08em;
+    margin: 1.3em 0 .25em;
+    border-left: 4px solid $accent;
+    padding-left: .55em;
+    color: $ink;
+  }
+
+  .work {
+    display: grid;
+    grid-template-columns: 29% minmax(0, 1fr);
+    gap: 1.25em;
+    align-items: center;
+    padding: 1.35em 0;
+
+    & + .work { border-top: 1px solid $border-color; }
+
+    .work-figure {
+      cursor: zoom-in;
+
+      img {
+        width: 100%;
+        display: block;
+        border-radius: 4px;
+        border: 1px solid $border-color;
+        padding: 3px;
+      }
+
+      &:hover img { box-shadow: 0 2px 10px rgba($ink, .16); }
+    }
+
+    .work-info:only-child { grid-column: 1 / -1; }
+
+    .paper + .paper {
+      margin-top: .8em;
+      padding-top: .8em;
+      border-top: 1px dashed #cedae3;
+    }
+
+    h4 {
+      margin: 0;
+      font-size: 1em;
+      line-height: 1.35;
+      text-wrap: balance;
+      color: $ink;
+
+      a {
+        color: inherit;
+
+        &::after {
+          content: "\00a0↗";
+          font-size: .85em;
+          color: $accent;
+        }
+      }
+    }
+
+    a {
+      color: $accent;
+      text-decoration: none;
+
+      &:hover, &:focus {
+        color: $accent;
+        text-decoration: underline;
+      }
+    }
+
+    p, .work-links {
+      margin: .37em 0 0;
+      font-size: .87em;
+      line-height: 1.55;
+    }
+
+    .authors strong { color: $ink; }
+    .author-name { white-space: nowrap; }
+
+    .co-first {
+      color: $accent;
+      font-size: .88em;
+    }
+
+    .venue {
+      font-weight: 600;
+      color: $ink;
+
+      span {
+        display: inline-block;
+        font-size: .87em;
+        line-height: 1.55;
+        padding: .05em .5em;
+        margin-left: .25em;
+        border-radius: 4px;
+        color: #1c6d58;
+        background: #e7f6f0;
+      }
+    }
+
+    .work-summary { color: $subtle; }
+
+    .work-links {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: .8em;
+      font-weight: 600;
+
+      a { padding: .13em 0; }
+    }
+
+    @media (min-width: $large) and (max-width: 1279px) {
+      grid-template-columns: 27% minmax(0, 1fr);
+      gap: 1em;
+      h4 { font-size: .95em; }
+    }
+
+    @media (max-width: 640px) {
+      display: block;
+
+      .work-figure {
+        display: block;
+        max-width: 340px;
+        margin: 0 auto 1em;
+      }
+
+      p, .work-links { font-size: .93em; }
+      .work-links a { padding: .35em 0; }
+    }
+  }
+
+  #education + ul, #honors + ul {
+    padding-left: 1.2em;
+    font-size: .94em;
+
+    li::marker { color: $accent; }
+  }
+
+  #education + ul p { margin: .35em 0; }
+  #education + ul li + li { margin-top: 1.15em; }
+}

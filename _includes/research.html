@@ -1,0 +1,58 @@
+<section class="research" id="publications">
+  <h2>代表性论文</h2>
+  {% for group in site.data.research %}
+    <section class="research-topic">
+      <h3>{{ group.topic }}</h3>
+      {% for work in group.works %}
+        <article class="work" id="{{ work.id }}">
+          {% if work.image %}
+            {% assign figure_url = base_path | append: "/images/papers/" | append: work.image %}
+            <a class="work-figure image-popup" href="{{ figure_url }}" aria-label="放大查看{{ work.alt }}">
+              <img src="{{ figure_url }}" alt="{{ work.alt }}" loading="lazy" decoding="async">
+            </a>
+          {% endif %}
+          <div class="work-info">
+            {% for paper in work.papers %}
+              <div class="paper">
+                <h4 lang="en">
+                  {% if paper.url %}<a href="{{ paper.url }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}
+                </h4>
+                <p class="authors">
+                  {% assign authors = paper.authors | split: ", " %}
+                  {% for author in authors %}
+                    <span class="author-name">
+                      {%- if author == site.name -%}
+                        <strong>{{ author }}</strong>
+                        {%- if paper.co_first and forloop.first == false -%}
+                          <small class="co-first">（共同第一作者）</small>
+                        {%- endif -%}
+                      {%- else -%}
+                        {{ author }}
+                      {%- endif -%}
+                      {%- unless forloop.last %},{% endunless -%}
+                    </span>
+                  {% endfor %}
+                </p>
+                <p class="venue">
+                  {{ paper.venue }}
+                  {% if paper.highlight %}<span>{{ paper.highlight }}</span>{% endif %}
+                  {% if paper.pdf %}<a href="{{ paper.pdf }}">[PDF]</a>{% endif %}
+                </p>
+              </div>
+            {% endfor %}
+            <p class="work-summary">{{ work.summary }}</p>
+            {% if work.links %}
+              <div class="work-links" lang="en">
+                {% for link in work.links %}
+                  {% assign label = link[0] %}
+                  {% assign hint = work.hints[label] %}
+                  <a href="{{ link[1] | escape }}"{% if hint %} title="{{ hint | escape }}"{% endif %}>[{{ link[0] }}]</a>
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </section>
+  {% endfor %}
+</section>
