@@ -82,6 +82,26 @@
     margin: 1.6em 0 .8em;
   }
 
+  .research h2 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    small {
+      color: $subtle;
+      font-weight: normal;
+      font-size: .65em;
+    }
+  }
+
+  .research sup {
+    color: $accent;
+    font-size: .85em;
+    font-weight: bold;
+    top: -.35em;
+  }
+
   .research-topic h3 {
     font-size: 1.08em;
     margin: 1.3em 0 .25em;
@@ -157,11 +177,6 @@
 
     .authors strong { color: $ink; }
     .author-name { white-space: nowrap; }
-
-    .co-first {
-      color: $accent;
-      font-size: .88em;
-    }
 
     .venue {
       font-weight: 600;

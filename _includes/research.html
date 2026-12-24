@@ -1,5 +1,5 @@
 <section class="research" id="publications">
-  <h2>代表性论文</h2>
+  <h2>代表性论文 <small><sup>*</sup> 共同第一作者</small></h2>
   {% for group in site.data.research %}
     <section class="research-topic">
       <h3>{{ group.topic }}</h3>
@@ -23,11 +23,11 @@
                     <span class="author-name">
                       {%- if author == site.name -%}
                         <strong>{{ author }}</strong>
-                        {%- if paper.co_first and forloop.first == false -%}
-                          <small class="co-first">（共同第一作者）</small>
-                        {%- endif -%}
                       {%- else -%}
                         {{ author }}
+                      {%- endif -%}
+                      {%- if paper.co_first_count and forloop.index <= paper.co_first_count -%}
+                        <sup title="共同第一作者">*</sup>
                       {%- endif -%}
                       {%- unless forloop.last %},{% endunless -%}
                     </span>

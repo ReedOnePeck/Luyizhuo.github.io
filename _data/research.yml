@@ -1,3 +1,34 @@
+- topic: 脑机智能
+  works:
+    - id: emotion
+      image: emotion.webp
+      alt: 比较多模态大语言模型、人类情绪判断与大脑活动的实验设计
+      summary: 从模型对 2,180 段视频的情绪相似性判断中提取 30 个情绪维度，用来预测人脑社会情绪相关区域的活动。
+      papers:
+        - title: Multimodal large language models converge towards the human-like geometry of abstract emotion
+          url: https://www.nature.com/articles/s42256-026-01338-1
+          authors: Changde Du, Yizhuo Lu, Zhongyu Huang, Yi Sun, Zisen Zhou, Shaozheng Qin, Huiguang He
+          co_first_count: 2
+          venue: Nature Machine Intelligence 2026
+      links:
+        Project Page: https://reedonepeck.github.io/ai-emotion.github.io/
+        Code: https://github.com/ReedOnePeck/MLLM_Emotion
+        Source Data: https://osf.io/wtp98/files/osfstorage
+
+    - id: cogalign
+      image: cogalign.webp
+      alt: CogAlign 从人类三选一判断中推断影响物体相似性判断的语义维度
+      summary: CogAlign 从 470 万次人类判断中提取比较物体相似性的依据，让模型学习人们如何做选择并解释理由。
+      papers:
+        - title: Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions
+          url: https://arxiv.org/abs/2610.41951
+          authors: Ning E, Changde Du, Yizhuo Lu, Huiguang He
+          co_first_count: 3
+          venue: NeurIPS 2026
+      links:
+        Project Page: https://ening-open.github.io/profile/pages/neurips/cogalign/index.html
+        Code: https://github.com/ening-open/cogalign
+
 - topic: 脑机接口
   works:
     - id: mind-omni
@@ -8,6 +39,7 @@
         - title: "Mind-Omni: A Unified Multi-Task Framework for Brain-Vision-Language Modeling via Discrete Diffusion"
           url: https://proceedings.mlr.press/v306/lu26d.html
           authors: Yizhuo Lu, Changde Du, Qingyu Shi, Hang Chen, Jie Peng, Liuyun Jiang, Shuangchen Zhao, Huiguang He
+          co_first_count: 2
           venue: ICML 2026
           highlight: Spotlight · Top 2.2%
       links:
@@ -22,6 +54,7 @@
         - title: "Animate Your Thoughts: Reconstruction of Dynamic Natural Vision from Human Brain Activity"
           url: https://arxiv.org/pdf/2405.03280
           authors: Yizhuo Lu, Changde Du, Chong Wang, Xuanliu Zhu, Liuyun Jiang, Xujin Li, Huiguang He
+          co_first_count: 2
           venue: ICLR 2025
       links:
         Project Page: https://mind-animator-design.github.io/
@@ -41,10 +74,12 @@
           url: https://dl.acm.org/doi/10.1145/3581783.3613832
           pdf: https://arxiv.org/pdf/2308.04249
           authors: Yizhuo Lu, Changde Du, Qiongyi Zhou, Dianpeng Wang, Huiguang He
+          co_first_count: 2
           venue: ACM MM 2023
         - title: "Versatile Framework with Semantic and Structural guidance for Image Reconstruction from Brain Activity"
           url: https://arxiv.org/abs/2606.00121
           authors: Yizhuo Lu, Changde Du, Qiongyi Zhou, Liuyun Jiang, Huiguang He
+          co_first_count: 2
           venue: Machine Intelligence Research (MIR) 2026
           highlight: 期刊扩展版
       links:
@@ -62,7 +97,7 @@
       papers:
         - title: "UniMind: Disentangling Neural Representations for Unified Multi-Subject Video Decoding with Generalizable Adaptation"
           authors: Hang Chen, Yizhuo Lu, Changde Du, Huiguang He
-          co_first: true
+          co_first_count: 3
           venue: AAAI 2027
 
     - id: mtree-net
@@ -73,38 +108,8 @@
         - title: Exploring EEG and Eye Movement Fusion for Multi-Class Target RSVP-BCI
           url: https://arxiv.org/abs/2501.03596
           authors: Xujin Li, Wei Wei, Kun Zhao, Jiayu Mao, Yizhuo Lu, Shuang Qiu, Huiguang He
+          co_first_count: 2
           venue: Information Fusion 2025
       links:
         Code: https://github.com/lixujin99/MTREE-Net
         Data: https://doi.org/10.57760/sciencedb.17705
-
-- topic: 脑机智能
-  works:
-    - id: emotion
-      image: emotion.webp
-      alt: 比较多模态大语言模型、人类情绪判断与大脑活动的实验设计
-      summary: 从模型对 2,180 段视频的情绪相似性判断中提取 30 个情绪维度，用来预测人脑社会情绪相关区域的活动。
-      papers:
-        - title: Multimodal large language models converge towards the human-like geometry of abstract emotion
-          url: https://www.nature.com/articles/s42256-026-01338-1
-          authors: Changde Du, Yizhuo Lu, Zhongyu Huang, Yi Sun, Zisen Zhou, Shaozheng Qin, Huiguang He
-          co_first: true
-          venue: Nature Machine Intelligence 2026
-      links:
-        Project Page: https://reedonepeck.github.io/ai-emotion.github.io/
-        Code: https://github.com/ReedOnePeck/MLLM_Emotion
-        Source Data: https://osf.io/wtp98/files/osfstorage
-
-    - id: cogalign
-      image: cogalign.webp
-      alt: CogAlign 从人类三选一判断中推断影响物体相似性判断的语义维度
-      summary: CogAlign 从 470 万次人类判断中提取比较物体相似性的依据，让模型学习人们如何做选择并解释理由。
-      papers:
-        - title: Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions
-          url: https://arxiv.org/abs/2610.41951
-          authors: Ning E, Changde Du, Yizhuo Lu, Huiguang He
-          co_first: true
-          venue: NeurIPS 2026
-      links:
-        Project Page: https://ening-open.github.io/profile/pages/neurips/cogalign/index.html
-        Code: https://github.com/ening-open/cogalign
