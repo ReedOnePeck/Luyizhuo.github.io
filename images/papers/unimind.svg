@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">UniMind 研究示意图</title>
+  <desc id="desc">多名受试者的脑活动经过神经表征解耦，用于统一的视频解码。图中视频为示意。</desc>
+  <defs>
+    <g id="brain" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M77 68 Q89 83 110 77 Q125 73 123 56 L93 47 Z"/>
+      <path d="M79 63 Q78 76 93 87 L82 90 Q67 79 66 64 Z"/>
+      <path d="M21 66 C4 66 0 47 10 36 Q10 21 28 19 Q34 6 50 9 Q62 -1 78 7 Q97 4 107 16 Q121 16 127 32 Q142 42 133 58 Q127 69 109 62 Q95 58 85 65 L62 75 Q47 81 36 66 Q30 61 21 66Z"/>
+      <g fill="none">
+        <path d="M29 19 Q47 17 42 34 M51 9 Q63 17 60 28 T66 41 M79 7 Q71 18 82 26 Q94 37 83 47 M108 16 Q97 23 102 34 L113 41 M126 32 Q111 30 113 41 Q112 54 126 50 M36 66 Q31 54 49 48 L78 48 Q92 49 99 57 M52 63 Q63 55 78 59 M15 47 Q26 49 28 36"/>
+        <path d="M94 69 L109 66 M99 73 L113 71" stroke-width="2"/>
+      </g>
+    </g>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#607e92"/>
+    </marker>
+    <g id="film">
+      <rect width="155" height="113" rx="7" fill="#e4f2fc" stroke="#426784" stroke-width="3"/>
+      <circle cx="113" cy="31" r="16" fill="#f6bb68"/>
+      <path d="M3 85 L48 30 L86 73 L110 49 L152 85 V102 H3Z" fill="#91bed1"/>
+      <path d="M3 81 Q44 61 81 79 T152 76 V105 H3Z" fill="#52a396"/>
+      <path d="M2 9H153 M2 104H153" stroke="#426784" stroke-width="15"/>
+      <path d="M8 9H151 M8 104H151" stroke="#fff" stroke-width="6" stroke-dasharray="11 9"/>
+    </g>
+  </defs>
+  <rect width="760" height="430" fill="white"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#274760" text-anchor="middle">
+    <g font-size="26" font-weight="600">
+      <text x="106" y="41">多名受试者</text>
+      <text x="372" y="41">神经表征解耦</text>
+      <text x="626" y="41">视频解码</text>
+    </g>
+    <use href="#brain" x="38" y="63" color="#407ca6" fill="#daedf9"/>
+    <use href="#brain" x="38" y="169" color="#338878" fill="#dbf1e9"/>
+    <use href="#brain" x="38" y="275" color="#9570ac" fill="#efe5f8"/>
+    <g stroke="#607e92" stroke-width="4" fill="none" marker-end="url(#arrow)">
+      <path d="M188 110H211 Q224 110 230 125 L252 177 H279"/>
+      <path d="M188 215H279"/>
+      <path d="M188 321H211 Q224 321 230 306 L252 253 H279"/>
+      <path d="M466 215H519"/>
+    </g>
+    <rect x="292" y="103" width="160" height="224" rx="18" fill="#f6f9fc" stroke="#b7ccdc" stroke-width="3"/>
+    <g fill="none" stroke-width="11" stroke-linecap="round">
+      <path d="M314 176 C362 176 355 266 431 266" stroke="#9570ac"/>
+      <path d="M314 254 C362 254 355 164 431 164" stroke="#407ca6"/>
+      <path d="M314 215H431" stroke="#338878"/>
+    </g>
+    <g fill="#fff" stroke-width="5">
+      <circle cx="431" cy="164" r="10" stroke="#407ca6"/>
+      <circle cx="431" cy="215" r="10" stroke="#338878"/>
+      <circle cx="431" cy="266" r="10" stroke="#9570ac"/>
+    </g>
+    <use href="#film" x="568" y="141" opacity=".45"/>
+    <use href="#film" x="550" y="158" opacity=".75"/>
+    <use href="#film" x="532" y="175"/>
+    <text x="380" y="402" font-size="24" fill="#526e82">UniMind · 研究示意图</text>
+  </g>
+</svg>

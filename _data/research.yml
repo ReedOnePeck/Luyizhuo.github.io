@@ -55,6 +55,16 @@
         Data: 百度网盘 · 提取码 qr5u
         Results: 百度网盘 · 提取码 vnx8
 
+    - id: unimind
+      image: unimind.svg
+      alt: UniMind 研究示意图，通过神经表征解耦实现跨受试者视频解码
+      summary: UniMind 通过解耦神经表征，用同一模型解码不同受试者观看的视频。
+      papers:
+        - title: "UniMind: Disentangling Neural Representations for Unified Multi-Subject Video Decoding with Generalizable Adaptation"
+          authors: Hang Chen, Yizhuo Lu, Changde Du, Huiguang He
+          co_first: true
+          venue: AAAI 2027
+
     - id: mtree-net
       image: mtree-net.webp
       alt: MTREE-Net 双流网络融合脑电和眼动信号的结构图
